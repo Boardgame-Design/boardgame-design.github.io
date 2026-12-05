@@ -1,26 +1,24 @@
 # Design Days
 
-Bring a prototype to play, or come as a playtester!
+Bring a prototype to test, or come empty-handed to play!
 
-All Design Day events are organized by Trevor Muller-Hegel of [Split Perspective Studios](split_perspective_studios).
-
-
-## When
-
-Usually
-
-- the second Saturday, and
-- the last Sunday
-
-...of the month, from 2pm to 6pm.
-
-Please check [the calendar](/) for exact dates.
+Design days are always free!
 
 
-## Where
+## When and Where
 
-Design Days are generously hosted by [The Source Comics & Games](https://sourcecomicsandgames.com/) in Roseville, MN.
+Usually:
 
+- the second Saturday, and the last Sunday of the month.
+- from 1pm to 5pm.
+- hosted by [The Source Comics & Games](https://sourcecomicsandgames.com/) in Roseville, MN.
+
+Please check [the calendar](/) for specifics.
+
+
+## History
+
+Design Day events were started by and previously organized by Trevor Muller-Hegel of _Split Perspective Studios_.
 
 
 
