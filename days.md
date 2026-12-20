@@ -16,6 +16,11 @@ Usually:
 Please check [the calendar](/) for specifics.
 
 
+## Discord
+
+Design Days has an active online community that discusses local events and game design on Discord. You can [join the Discord](https://discord.gg/QS4hm3hfBs) for free.
+
+
 ## History
 
 Design Day events were started by and previously organized by Trevor Muller-Hegel of _Split Perspective Studios_.

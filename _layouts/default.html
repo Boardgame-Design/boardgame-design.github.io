@@ -9,7 +9,8 @@
     <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
     <style>
       body {
-        a:hover, a:focus {
+        p a:hover, p a:focus,
+        li a:hover, li a:focus {
             text-decoration: underline #069;
             font-weight: 400;
         }
@@ -17,9 +18,12 @@
         h2 a:hover, h2 a:focus,
         h3 a:hover, h3 a:focus,
         h4 a:hover, h4 a:focus,
-        h5 a:hover, h5 a:focus,
+        h5 a:hover, h5 a:focus {
+            text-decoration: underline #069;
+        }
         strong {
             color: #727272;
+            font-weight: 700;
         }
         strong a:hover, strong a:focus{
             font-weight: 700;
